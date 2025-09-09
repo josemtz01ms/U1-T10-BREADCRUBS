@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio</title>
+  <style>
+    .navbarobject {
+      width: 200%;
+      height: 100px;
+      border: none;
+      margin-bottom: 20px;
+    }
+    nav {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: blanchedalmond;
+      float: left;
+    }
+    nav a {
+      display: inline-block;
+      padding: 15px;
+      color: black;
+      font-family: Arial, Helvetica, sans-serif;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: grey;
+      font-size: 30px;
+      transition: all 1000ms;
+      font-size-adjust: 20px;
+    }
+
+    .breadcrumb {
+      font-size: 14px;
+      margin: 120px 0 20px 0;
+      padding: 8px 15px;
+      background-color: #f9f9f9;
+      border-radius: 5px;
+      font-family: Arial, sans-serif;
+      clear: both;
+    }
+    .breadcrumb ol {
+      list-style: none;
+      display: flex;
+      gap: 5px;
+      padding: 0;
+      margin: 0;
+    }
+    .breadcrumb li {
+      color: #555;
+    }
+    .breadcrumb li a {
+      text-decoration: none;
+      color: #0077cc;
+    }
+    .breadcrumb li a:hover {
+      text-decoration: underline;
+    }
+    .breadcrumb li::after {
+      content: ">";
+      margin: 0 5px;
+      color: #999;
+    }
+    .breadcrumb li:last-child {
+      font-weight: bold;
+    }
+    .breadcrumb li:last-child::after {
+      content: "";
+    }
+  </style>
+</head>
+<body>
+  <object data="navbar.html" type="text/html" title="Barra de navegación" class="navbarobject"></object>
+
+  <nav aria-label="breadcrumb" class="breadcrumb">
+    <ol>
+      <li><a href="index.html">Inicio</a></li>
+      <li>Inicio</li>
+    </ol>
+  </nav>
+
+  <h1>Bienvenido a mi Página Personal</h1>
+  <p>Esta es la sección de inicio.</p>
+</body>
+</html>
